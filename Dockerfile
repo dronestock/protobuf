@@ -10,7 +10,7 @@ RUN go install github.com/favadi/protoc-go-inject-tag@v${TAG_VERSION}
 
 
 
-FROM yoheimuta/protolint:0.58.0 AS protolint
+FROM yoheimuta/protolint:0.59.1 AS protolint
 
 
 
